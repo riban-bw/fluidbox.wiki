@@ -34,7 +34,7 @@ To build a riban fluidbox on Raspberry Pi with PCM5102 I2S audio interface and S
 * MIDI
   * sudo apt install midisport-firmware
 * Development tools
-  * sudo apt install git cmake build-essential
+  * sudo apt install git cmake build-essential libfreetype6-dev
 
 ## Fluidsynth
 * cd ~
