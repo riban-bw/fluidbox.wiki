@@ -16,6 +16,10 @@ To build a riban fluidbox on Raspberry Pi with PCM5102 I2S audio interface and S
   * Disable serial console, enable serial port
   * Enable SPI
   * Update
+* File system
+  * sudo apt install usbmount
+  * vi /etc/usbmount/usbmount.conf
+    * FS_MOUNTOPTIONS="-fstype=vfat,flush,gid=plugdev,dmask=0002,fmask=0113"
 * Soundcard and audio
   * sudo vi /boot/config.txt
     * #dtparam=audio=on
