@@ -54,6 +54,7 @@ To build a riban fluidbox on Raspberry Pi with PCM5102 I2S audio interface and S
 		
 ## fluidbox
 * cd ~
+* sudo apt install fonts-liberation
 * git clone https://github.com/riban-bw/fluidbox.git
 * cd fluidbox
 * make all
