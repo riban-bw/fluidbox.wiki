@@ -32,7 +32,9 @@ Press and hold the BACK button until the PERFORMANCE screen shows then press and
 Pressing the ENTER button from the PERFORMANCE screen will navigate to the EDIT menu. UP and DOWN buttons allow highlighting of menu options, ENTER selects the menu option and BACK navigates to the previous menu or screen. To return to PERFORMANCE screen at any point, press and hold the BACK button.
 
 # Mixer
-The mixer allows adjustment of the overall volume and individual level of each instrument (MIDI channel). The current levels are indicated by vertical bars (faders). The currently selected fader is identified by a coloured bar below the fader. UP and DOWN buttons adjust the level of the selected fader. LEFT and RIGHT change which fader is selected.
+The mixer allows adjustment of the overall volume and individual level of each instrument (MIDI channel).
+![Mixer image](https://raw.githubusercontent.com/riban-bw/fluidbox/wiki/media/mixer.png)
+The current levels are indicated by vertical bars (faders). The currently selected fader is identified by a coloured bar below the fader. UP and DOWN buttons adjust the level of the selected fader. LEFT and RIGHT change which fader is selected.
 The name of the channel / instrument is shown on the fader strip and in the title bar when selected.
 A red horizontal bar below each fader indicates MIDI note-on activity. The bar is longer when more notes are being held.
 
