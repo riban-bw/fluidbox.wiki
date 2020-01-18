@@ -16,7 +16,7 @@ Holding down the BACK button will return to the HOME screen.  Holding down the B
 Holding down the SELECT button will silence all currently playing sounds (PANIC function).
 
 # Performance Mode
-When first started Fluidbox enters _performsncd mode_. The last selected _preset_ is selected with an instrument / sound assigned to each MIDI channel (1-16). A list of available _presets_ is displayed with the currently selected one highlighted.
+When first started Fluidbox enters _performance mode_. The last selected _preset_ is selected with an instrument / sound assigned to each MIDI channel (1-16). A list of available _presets_ is displayed with the currently selected one highlighted.
 Any number of MIDI controllers (keyboards, sequencers, etc.) may be connected and all will control Fluidbox.
 Sending MIDI messages such as sustain, pitchbend, program change, etc. will affect the corresponding instrument, based on MIDI channel.
 Pressing the UP and DOWN buttons will select each _preset_ from the list.
