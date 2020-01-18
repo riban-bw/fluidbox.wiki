@@ -2,16 +2,16 @@ Fluidbox is a soundfont synthesizer that runs on a Raspberry Pi. It uses the Flu
 
 # User interface
 Fluidbox has a small screen and four buttons:
-- UP - Increases selection
-- DOWN - Decreases selection
-- SELECT - Selects the currently highlighted option
-- BACK - Steps back to previous menu
+- UP
+- DOWN
+- SELECT
+- BACK
 
 The screen shows an hierarchical menu structure. Pressing UP or DOWN moves the highlight in the list of menu options. Pressing SELECT selects the highlighted option, moving to the next page if appropriate. Pressing BACK cancels the current operation, moving to the previous page if appropriate.
 
 Holding down the UP or DOWN buttons will trigger auto-repeat, i.e. the action will be repeated rapidly until the button is released.
 
-Holding down the BACK button will return to the HOME screen unless on the HOME screen where it navigates to the POWER screen.
+Holding down the BACK button will return to the HOME screen.  Holding down the BACK button whilst on the HOME screen navigates to the POWER screen, allowing shutdown or restart.
 
 Holding down the SELECT button will silence all currently playing sounds (PANIC function).
 
