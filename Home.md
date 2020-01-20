@@ -62,8 +62,14 @@ Press ENTER to save the current _preset_. You are returned to _performance mode_
 # New preset
 Press ENTER to create a new _preset_. You are returned to _performance mode_.
 
+# Copy preset
+Press ENTER to create a new _preset_ based on the currently selected _preset_. You are returned to _performance mode_.
+
 # Delete preset
 Press ENTER to delete the current _preset_. A confirmation screen is shown. Press ENTER to delete (you are returned to _performance mode_) or CANCEL to abort.
+
+# Configuration
+Press ENTER to open the configuration menu. Configuration menu has the following options:
 
 # Manage soundfonts
 ## Copy from USB
@@ -86,9 +92,30 @@ Press ENTER to discard any changes made since startup or last save.
 - Save and restart
 - Power off
 - Restart
+- Restart app only
+
+# Screen brightness
+Press ENTER to allow adjustment of screen brightness. Brightness may be adjusted from 5% to 100%.
 
 # Software update
 At startup Fluidbox looks at the (first) USB storage device (e.g. flash memory stick) for a file called _fluidbox_ and a file called _fluidbox.config_. If either is found it displays a menu offering to update the software, restore the backup (config) or both. Waiting for a few seconds for the countdown bar to expire or pressing the BACK button will continue to the main application. Pressing up or down will change the selection in the list and pressing SELECT button will perform the update.
+
+# Look and feel
+Fluidbox uses a custom graphical user interface which is optimised for the small, low resolution screen. Some colours may be adjusted by manually editing the configuration file. Within the [global] section are a set of parameters which have a 24-bit hexadecimal representation of the colour with most significant byte representing red component, middle byte representing green component and least significant byte representing blue component. The following elements may be adjusted:
+
+- style_canvas: Colour of screen onto which everything else is painted
+- style_title_background: Colour of the title bar at top of each screen
+- style_title_text: Colour of the text within the title bar at top of each screen
+- style_select_background: Colour of the bar highlighting the current entry in a list
+- style_entry_text: Colour of the text in each list
+- style_disabled_text: Colour of disable text in each list - used for disabled effects parameters
+- style_mixer_highlight: Colour of the bar that indicates which mixer channel or preset name character is selected
+- style_mixer_fader_background: Colour of the mixer channel vertical value bar
+- style_mixer_fader_text: Colour of the text within the fader bar
+- style_alert_canvas: Colour of the screen onto which alerts are painted
+- style_alert_yes_background: Colour of the "YES" button
+- style_alert_no_background: Colour of the "NO" button
+- style_toast_background: Colour of pop-up messages, e.g. "Soundfont loading..."
 
 # Building a fluidbox
 See instructions on how to build a fluidbox [[here|building]].
